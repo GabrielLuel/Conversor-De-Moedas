@@ -77,7 +77,7 @@ public class Main
 
         }catch (Exception ex)
         {
-
+            throw new RuntimeException(ex);
         }
     }
 
